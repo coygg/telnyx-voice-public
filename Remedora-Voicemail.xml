@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Response>
+  <Say voice="alice">Welcome to the Physician Answering Service. Please leave your first and last name, phone number, and we will direct it to the appropriate party.</Say>
+  <Record playBeep="true" maxLength="180" timeout="6" transcription="true" transcriptionEngine="Telnyx" finishOnKey="#" />
+  <Say voice="alice">Thank you. Goodbye.</Say>
+  <Hangup />
+</Response>
